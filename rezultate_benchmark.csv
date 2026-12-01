@@ -1,0 +1,11 @@
+TipExecutor,TipTask,NumarTaskuri,DurataTotalaMs,ThroughputTaskuriPeSec,VarfMemorieHeapMB,VarfThreaduriOS
+PlatformThreads(200),IO_BOUND,1000,518,1930.50,6,235
+VirtualThreads,IO_BOUND,1000,121,8264.46,5,35
+PlatformThreads(200),IO_BOUND,5000,2535,1972.39,6,235
+VirtualThreads,IO_BOUND,5000,136,36764.71,11,35
+PlatformThreads(200),IO_BOUND,10000,5043,1982.95,4,235
+VirtualThreads,IO_BOUND,10000,135,74074.07,18,35
+PlatformThreads(200),CPU_BOUND,2000,112,17857.14,3,235
+VirtualThreads,CPU_BOUND,2000,84,23809.52,3,35
+PlatformThreads(200),IO_PINNED,500,312,1602.56,5,235
+VirtualThreads,IO_PINNED,500,105,4761.90,3,35
